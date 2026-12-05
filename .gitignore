@@ -1,0 +1,27 @@
+out/
+*.ser
+sources.txt
+# Java compiled files
+*.class
+out/
+build/
+target/
+
+# IDE
+.idea/
+.vscode/
+nbproject/private/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Database
+*.db
+*.sqlite
+
+# Database credentials
+db.properties
+
+# Local application data
+*.ser
