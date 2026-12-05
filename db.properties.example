@@ -1,0 +1,4 @@
+# Contoh konfigurasi database DERS
+db.url=jdbc:mariadb://localhost:3306/ders_db
+db.user=ders
+db.password=(isi password disini)
