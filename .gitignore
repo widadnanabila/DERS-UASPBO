@@ -1,27 +1,24 @@
-out/
-*.ser
-sources.txt
-# Java compiled files
-*.class
+# Hasil kompilasi
 out/
 build/
 target/
+*.class
+sources.txt
 
 # IDE
 .idea/
-.vscode/
 nbproject/private/
+.vscode/*
+!.vscode/settings.json
 
 # OS
 .DS_Store
 Thumbs.db
 
-# Database
+# Database dan data lokal
+*.ser
 *.db
 *.sqlite
 
-# Database credentials
+# Kredensial database
 db.properties
-
-# Local application data
-*.ser
