@@ -1,6 +1,10 @@
 # DERS - Disaster Emergency Response System
 UAS Pemrograman Berorientasi Objek 2026 - Tema D05
 
+## Anggota Kelompok
+- Widad Nabila Arianto [257006111007]
+- Aulia Nur Majid [257006111029]
+
 Aplikasi desktop (Java Swing) untuk mengelola laporan kejadian bencana, prioritas,
 alokasi petugas & peralatan, lokasi pengungsian, dan pemantauan status penanganan.
 
@@ -9,7 +13,7 @@ Prasyarat: JDK 11+ (diuji Java 21), MariaDB, dan driver JDBC di folder `lib/`.
 Langkah lengkap (Linux Mint, MariaDB, phpMyAdmin): lihat **PANDUAN_DATABASE.md**.
 - Linux/macOS: `./build-dan-jalankan.sh`
 - Windows: `build-dan-jalankan.bat`
-- Pengujian logika bisnis (18 skenario, tanpa database): `./jalankan-pengujian.sh`
+- Pengujian logika bisnis (26 skenario, tanpa database): `./jalankan-pengujian.sh`
 
 Koneksi diatur di `db.properties`. Jika database tidak dapat dihubungi, aplikasi memakai file
 `ders-data.ser` sebagai cadangan.
